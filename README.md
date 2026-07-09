@@ -1,5 +1,4 @@
-<div align="center">
-  <img src="https://portafolio-sandy-omega.vercel.app/favicon.png" width="140" alt="Logo Benjamín González" />
+![Logo del Proyecto](favicon.png)
 
   <h1>Benjamín González</h1>
 
