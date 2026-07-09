@@ -1,4 +1,4 @@
-<img src="favicon.png" width="100" height="100" alt="Logo del proyecto">
+<img src="favicon.png" width="200" height="200" alt="Logo del proyecto">
 
   <h1>Benjamín González</h1>
 
