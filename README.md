@@ -3,7 +3,7 @@
 </p>
   <h1 align="center">Benjamín González</h1>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=620&lines=Analista+Programador+%C2%B7+Full+Stack+Developer;Next.js+%C2%B7+Spring+Boot+%C2%B7+FastAPI+%C2%B7+Docker;Del+dise%C3%B1o+a+producci%C3%B3n+con+cultura+DevOps" alt="Roles" />
+  <img align="center" src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=620&lines=Analista+Programador+%C2%B7+Full+Stack+Developer;Next.js+%C2%B7+Spring+Boot+%C2%B7+FastAPI+%C2%B7+Docker;Del+dise%C3%B1o+a+producci%C3%B3n+con+cultura+DevOps" alt="Roles" />
 </div>
 
 <div align="center">
