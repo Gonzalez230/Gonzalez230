@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:818cf8,100:a855f7&height=200&section=header&text=Benjam%C3%ADn%20Gonz%C3%A1lez&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Analista%20Programador%20%C2%B7%20Full%20Stack%20Developer&descAlignY=58&descSize=18&descAlignX=50" width="100%" alt="Benjamín González" />
+  <img src="https://portafolio-sandy-omega.vercel.app/favicon.png" width="140" alt="Logo Benjamín González" />
+
+  <h1>Benjamín González</h1>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=620&lines=Analista+Programador+%C2%B7+Full+Stack+Developer;Next.js+%C2%B7+Spring+Boot+%C2%B7+FastAPI+%C2%B7+Docker;Del+dise%C3%B1o+a+producci%C3%B3n+con+cultura+DevOps" alt="Roles" />
 </div>
 
 <div align="center">
@@ -13,16 +17,28 @@
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Puerto%20Montt%2C%20Chile-181321?style=for-the-badge&logo=googlemaps&logoColor=a855f7" alt="Ubicación" />
+  <br /><br />
+  <img src="https://komarev.com/ghpvc/?username=Gonzalez230&label=Visitas%20al%20perfil&color=a855f7&style=flat-square" alt="Visitas al perfil" />
 </div>
 
 ---
 
 ## 👋 Sobre mí
 
-Soy **Analista Programador Full Stack** formado en Duoc UC (Puerto Montt, Chile), con **Certificación Fullstack**. Construyo software **robusto y escalable de principio a fin** — desde interfaces modernas con React y Tailwind hasta backends sólidos con Java, Spring Boot, Kotlin y Python, integrando cultura **DevOps** para asegurar despliegues limpios y automatizados en producción.
+Soy **Analista Programador Full Stack** formado en Duoc UC (Puerto Montt, Chile), con **Certificación Fullstack**. Construyo software **robusto y escalable de principio a fin** — desde interfaces modernas con Next.js y Tailwind hasta backends sólidos con Java, Spring Boot, Kotlin y Python, integrando cultura **DevOps** para asegurar despliegues limpios y automatizados en producción.
 
-- 🔭 Actualmente en **práctica profesional** desarrollando una plataforma *legal-tech* de firma electrónica en **NotariaX**.
-- 🌱 Profundizando en **arquitectura de microservicios**, *cloud* (AWS) y aseguramiento de calidad (*testing*).
+```yaml
+nombre:       Benjamín González
+rol:          Analista Programador · Full Stack Developer
+ubicación:    Puerto Montt, Chile 🇨🇱
+formación:    Duoc UC · Certificación Fullstack
+enfoque:      Software robusto, escalable y bien desplegado
+disponible:   Abierto a nuevas oportunidades 🚀
+```
+
+- 💼 Realicé mi **práctica profesional** en **NotariaX**, desarrollando una plataforma _legal-tech_ de firma electrónica.
+- 🔭 **Abierto a nuevas oportunidades** como Analista Programador / Full Stack Developer.
+- 🌱 Profundizando en **arquitectura de microservicios**, _cloud_ (AWS) y aseguramiento de calidad (_testing_).
 - 💬 Pregúntame sobre **React, Spring Boot, FastAPI, PostgreSQL, Docker** o **DevOps**.
 - 📫 Contáctame en **benjagonzalez230@gmail.com**.
 
@@ -30,11 +46,11 @@ Soy **Analista Programador Full Stack** formado en Duoc UC (Puerto Montt, Chile)
 
 ## 🚀 Proyectos destacados
 
-| Proyecto | Descripción | Stack | Enlace |
-| :--- | :--- | :--- | :---: |
-| **🔏 NotariaX** · Legal-Tech | Plataforma de firma electrónica notarial. Desarrollé módulos de firma digital (simple, avanzada y colaborativa), registro de identidad por **QR + cámara** y la nueva *landing*. | React · Firebase · PostgreSQL | [🔗](https://www.notariax.cl) |
-| **🥗 NutriFlow** · SaaS | Sistema en la nube que **automatiza consultas nutricionales**: cálculos metabólicos + pizarra **Drag & Drop** con motor de sugerencias. Reduce ~95% el tiempo por paciente. | React · NestJS · FastAPI · PostgreSQL · Redis · Docker | — |
-| **📊 ContaaaMind** | *Landing* corporativa para una empresa de servicios contables, con barra de **indicadores financieros en vivo** (UF, UTM, dólar). | HTML · CSS · JavaScript | [🔗](https://contaaamind.com) |
+| Proyecto                     | Descripción                                                                                                                                                                      | Stack                                                  |            Enlace             |
+| :--------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------- | :---------------------------: |
+| **🔏 NotariaX** · Legal-Tech | Plataforma de firma electrónica notarial. Desarrollé módulos de firma digital (simple, avanzada y colaborativa), registro de identidad por **QR + cámara** y la nueva _landing_. | Angular · Firebase · Typescript                        | [🔗](https://www.notariax.cl) |
+| **🥗 NutriFlow** · SaaS      | Sistema en la nube que **automatiza consultas nutricionales**: cálculos metabólicos + pizarra **Drag & Drop** con motor de sugerencias. Reduce ~95% el tiempo por paciente.      | React · NestJS · FastAPI · PostgreSQL · Redis · Docker |               —               |
+| **📊 ContaaaMind**           | _Landing_ corporativa para una empresa de servicios contables, con barra de **indicadores financieros en vivo** (UF, UTM, dólar).                                                | Next.js · Typescript                                   | [🔗](https://contaaamind.com) |
 
 ---
 
@@ -99,6 +115,8 @@ Soy **Analista Programador Full Stack** formado en Duoc UC (Puerto Montt, Chile)
 ---
 
 <div align="center">
+  <img src="https://portafolio-sandy-omega.vercel.app/favicon.png" width="46" alt="" />
+  <br/><br/>
   <i>“No solo escribo código: aseguro que llegue a producción de forma limpia, rápida y segura.”</i>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,100:818cf8&height=100&section=footer" width="100%" alt="" />
