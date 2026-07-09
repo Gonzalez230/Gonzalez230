@@ -17,8 +17,6 @@
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Puerto%20Montt%2C%20Chile-181321?style=for-the-badge&logo=googlemaps&logoColor=a855f7" alt="Ubicación" />
-  <br /><br />
-  <img src="https://komarev.com/ghpvc/?username=Gonzalez230&label=Visitas%20al%20perfil&color=a855f7&style=flat-square" alt="Visitas al perfil" />
 </div>
 
 ---
