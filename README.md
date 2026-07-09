@@ -1,4 +1,4 @@
-![Logo del Proyecto](favicon.png)
+<img src="favicon.png" width="100" height="100" alt="Logo del proyecto">
 
   <h1>Benjamín González</h1>
 
