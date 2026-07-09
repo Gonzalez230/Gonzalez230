@@ -1,10 +1,12 @@
 <p align="center">
   <img src="favicon.png" width="200" height="200" alt="Logo del proyecto">
 </p>
-  <h1 align="center">Benjamín González</h1>
 
+<h1 align="center">Benjamín González</h1>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=620&lines=Analista+Programador+%C2%B7+Full+Stack+Developer;Next.js+%C2%B7+Spring+Boot+%C2%B7+FastAPI+%C2%B7+Docker;Del+dise%C3%B1o+a+producci%C3%B3n+con+cultura+DevOps" alt="Roles" />
-</div>
+</p>
 
 <div align="center">
   <a href="https://portafolio-sandy-omega.vercel.app">
@@ -17,6 +19,8 @@
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Puerto%20Montt%2C%20Chile-181321?style=for-the-badge&logo=googlemaps&logoColor=a855f7" alt="Ubicación" />
+  <br /><br />
+  <img src="https://komarev.com/ghpvc/?username=Gonzalez230&label=Visitas%20al%20perfil&color=a855f7&style=flat-square" alt="Visitas al perfil" />
 </div>
 
 ---
@@ -26,12 +30,12 @@
 Soy **Analista Programador Full Stack** formado en Duoc UC (Puerto Montt, Chile), con **Certificación Fullstack**. Construyo software **robusto y escalable de principio a fin** — desde interfaces modernas con Next.js y Tailwind hasta backends sólidos con Java, Spring Boot, Kotlin y Python, integrando cultura **DevOps** para asegurar despliegues limpios y automatizados en producción.
 
 ```yaml
-nombre:       Benjamín González
-rol:          Analista Programador · Full Stack Developer
-ubicación:    Puerto Montt, Chile 🇨🇱
-formación:    Duoc UC · Certificación Fullstack
-enfoque:      Software robusto, escalable y bien desplegado
-disponible:   Abierto a nuevas oportunidades 🚀
+nombre: Benjamín González
+rol: Analista Programador · Full Stack Developer
+ubicación: Puerto Montt, Chile 🇨🇱
+formación: Duoc UC · Certificación Fullstack
+enfoque: Software robusto, escalable y bien desplegado
+disponible: Abierto a nuevas oportunidades 🚀
 ```
 
 - 💼 Realicé mi **práctica profesional** en **NotariaX**, desarrollando una plataforma _legal-tech_ de firma electrónica.
